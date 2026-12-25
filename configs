@@ -1,0 +1,6 @@
+my-zwrt-build/
+├── configs/
+│   └── my.config                  # 你的机型与插件配置
+└── .github/
+    └── workflows/
+        └── build-zwrt.yml         # 自动编译（含 ccache 加速）并发布到 Releases 的工作流
